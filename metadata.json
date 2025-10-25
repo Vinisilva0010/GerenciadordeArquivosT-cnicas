@@ -1,0 +1,5 @@
+{
+  "name": "Zanvexis Gerenciador de Especificações Técnicas",
+  "description": "An efficient web application for engineering and production teams to upload, organize, view, and download technical datasheets, material specifications, standards, and documentation. All files are stored locally in the browser using IndexedDB.",
+  "requestFramePermissions": []
+}
